@@ -1,0 +1,17 @@
+path,split,group,action,intervals,note
+smoke/American_History_X_smoke_h_nm_np1_fr_goo_26.avi,test,american-history-x,smoke,0.20-1.55,切镜后烟支靠近嘴部并可见吐烟
+smoke/Glory_smoke_h_nm_np1_fr_goo_41.avi,test,glory,smoke,0.38-3.62,切镜后人物侧坐并持续叼着烟支
+smoke/How_to_smoke_smoke_h_nm_np1_fr_goo_0.avi,test,how-to-smoke,smoke,0.45-2.50,正面近景手持卷烟吸入后移开
+smoke/Laughing_Girl_smoke_u_nm_np1_ri_goo_0.avi,test,laughing-girl,smoke,0.65-2.22,侧面中景手持卷烟靠近嘴部
+smoke/Raucher_Antiraucher_Werbung_smoke_h_cm_np1_fr_goo_2.avi,test,antiraucher-werbung,smoke,0.00-2.20,切镜前叼烟及用手移开
+smoke/Veoh_Alpha_Dog_1_smoke_h_nm_np1_fr_goo_20.avi,test,alpha-dog,smoke,0.00-1.90,近景点烟吸入后移开
+drink/Eurotrip_drink_h_nm_np1_ri_goo_7.avi,test,eurotrip,drink,,暗光中举瓶饮用
+drink/GardenWiseA256kb_drink_u_cm_np1_fr_goo_0.avi,test,gardenwise,drink,,双人场景右侧人物举杯
+drink/SocialSeminarBunny_drink_h_nm_np1_le_med_0.avi,test,social-seminar,drink,,侧脸举杯饮用
+drink/gangboy256kb_drink_h_nm_np1_ri_goo_0.avi,test,gangboy,drink,,多人场景中间人物饮用
+eat/20060723sfjffsomelikeitwarmed_eat_u_cm_np1_fr_med_2.avi,test,some-like-it-warmed,eat,,厨房人物拿碗进食
+eat/ChildrenOfMen_eat_u_cm_np1_fr_med_3.avi,test,children-of-men,eat,,室内暗光进食
+eat/NoCountryForOldMen_eat_u_nm_np1_fr_med_2.avi,test,no-country,eat,,拿食物送入口中
+chew/Blowing_Bubbles!_chew_h_nm_np1_fr_goo_2.avi,test,blowing-bubbles,chew,,正面近景咀嚼
+chew/Fun_Chewing_Gum!_chew_h_nm_np1_fr_med_0.avi,test,fun-chewing,chew,,侧脸咀嚼
+chew/prideandprejudice1_chew_u_nm_np1_fr_goo_6.avi,test,pride-prejudice,chew,,餐桌场景切换到咀嚼画面

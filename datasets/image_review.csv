@@ -1,0 +1,12 @@
+﻿path,group,decision,note
+Training/Training/smoking_0013.jpg,,exclude,蓝色装置外观接近电子烟
+Training/Training/smoking_0077.jpg,,exclude,画面偏暗，未能确认卷烟
+Training/Training/smoking_0085.jpg,,exclude,手嘴区域缺乏可见吸烟证据
+Training/Training/smoking_0165.jpg,,exclude,远景，手嘴区域缺乏可见吸烟证据
+Training/Training/smoking_0233.jpg,,exclude,可见电子烟装置
+Training/Training/smoking_0249.jpg,street-gray-jacket,keep,同一人物、服装及街景的相似画面
+Training/Training/smoking_0253.jpg,street-gray-jacket,keep,同一人物、服装及街景的相似画面
+Training/Training/smoking_0289.jpg,,exclude,黑色装置外观接近电子烟
+Training/Training/smoking_0405.jpg,,exclude,有烟雾，但装置外观不明确
+Training/Training/smoking_0529.jpg,,exclude,人物动作受遮挡，卷烟证据不明确
+Validation/Validation/smoking_0009.jpg,,exclude,可见电子烟装置

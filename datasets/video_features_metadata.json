@@ -1,0 +1,1131 @@
+[
+  {
+    "path": "smoke/A_Beautiful_Mind_1_smoke_h_nm_np1_fr_goo_8.avi",
+    "split": "dev",
+    "group": "a-beautiful-mind",
+    "fold": 0,
+    "duration_seconds": 2.033333333333333,
+    "intervals": [
+      [
+        0.48,
+        2.03
+      ]
+    ],
+    "frame_count": 9,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Buckle-Up_smoke_h_cm_np1_ri_goo_0.avi",
+    "split": "dev",
+    "group": "buckle-up",
+    "fold": 2,
+    "duration_seconds": 2.5,
+    "intervals": [
+      [
+        0.54,
+        2.35
+      ]
+    ],
+    "frame_count": 10,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/nice_smoking_girl_smoke_h_nm_np1_le_med_0.avi",
+    "split": "dev",
+    "group": "nice-smoking-girl",
+    "fold": 2,
+    "duration_seconds": 5.2,
+    "intervals": [
+      [
+        0.69,
+        3.65
+      ]
+    ],
+    "frame_count": 21,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Rauchen_f_r_Anf_nger_smoke_h_nm_np1_fr_med_0.avi",
+    "split": "dev",
+    "group": "rauchen-anfaenger",
+    "fold": 1,
+    "duration_seconds": 6.666666666666667,
+    "intervals": [
+      [
+        0.73,
+        3.76
+      ]
+    ],
+    "frame_count": 27,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/smoking_smoking_-_tricks!_smoke_h_nm_np1_fr_goo_0.avi",
+    "split": "dev",
+    "group": "smoking-tricks",
+    "fold": 0,
+    "duration_seconds": 4.166666666666667,
+    "intervals": [
+      [
+        0.0,
+        2.3
+      ]
+    ],
+    "frame_count": 17,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/zigarette_rauchen_smoke_h_nm_np1_fr_med_0.avi",
+    "split": "dev",
+    "group": "zigarette-rauchen",
+    "fold": 2,
+    "duration_seconds": 2.1666666666666665,
+    "intervals": [
+      [
+        0.46,
+        1.07
+      ]
+    ],
+    "frame_count": 9,
+    "action": "smoke"
+  },
+  {
+    "path": "drink/310ToYuma_drink_h_cm_np1_le_goo_3.avi",
+    "split": "dev",
+    "group": "310-to-yuma",
+    "fold": 1,
+    "duration_seconds": 3.1333333333333333,
+    "intervals": [],
+    "frame_count": 13,
+    "action": "drink"
+  },
+  {
+    "path": "drink/KUNG_FU_HUSTLE_drink_h_cm_np1_fr_goo_5.avi",
+    "split": "dev",
+    "group": "kung-fu-hustle",
+    "fold": 1,
+    "duration_seconds": 2.7,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "drink"
+  },
+  {
+    "path": "drink/MeettheParents_drink_u_nm_np1_fr_goo_4.avi",
+    "split": "dev",
+    "group": "meet-the-parents",
+    "fold": 1,
+    "duration_seconds": 1.8333333333333333,
+    "intervals": [],
+    "frame_count": 8,
+    "action": "drink"
+  },
+  {
+    "path": "drink/Return_of_the_King_13_drink_h_nm_np1_fr_goo_1.avi",
+    "split": "dev",
+    "group": "lord-of-the-rings",
+    "fold": 0,
+    "duration_seconds": 3.7,
+    "intervals": [],
+    "frame_count": 15,
+    "action": "drink"
+  },
+  {
+    "path": "eat/IamLegendII_eat_h_nm_np1_le_goo_8.avi",
+    "split": "dev",
+    "group": "i-am-legend",
+    "fold": 2,
+    "duration_seconds": 3.533333333333333,
+    "intervals": [],
+    "frame_count": 15,
+    "action": "eat"
+  },
+  {
+    "path": "eat/MeettheParents_eat_h_nm_np1_fr_goo_3.avi",
+    "split": "dev",
+    "group": "meet-the-parents",
+    "fold": 1,
+    "duration_seconds": 1.8666666666666667,
+    "intervals": [],
+    "frame_count": 8,
+    "action": "eat"
+  },
+  {
+    "path": "eat/The_Departed_-_Part_1_eat_h_nm_np1_fr_goo_10.avi",
+    "split": "dev",
+    "group": "the-departed",
+    "fold": 1,
+    "duration_seconds": 2.7,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "eat"
+  },
+  {
+    "path": "chew/AMADEUS_chew_h_nm_np1_fr_goo_7.avi",
+    "split": "dev",
+    "group": "amadeus",
+    "fold": 2,
+    "duration_seconds": 3.6333333333333333,
+    "intervals": [],
+    "frame_count": 15,
+    "action": "hand_near_mouth"
+  },
+  {
+    "path": "chew/Sweet_Candy_Bubbles_chew_h_cm_np1_fr_med_0.avi",
+    "split": "dev",
+    "group": "sweet-candy-bubbles",
+    "fold": 2,
+    "duration_seconds": 3.066666666666667,
+    "intervals": [],
+    "frame_count": 13,
+    "action": "hand_near_mouth"
+  },
+  {
+    "path": "smoke/After_work_smoke_in_the_garage_smoke_h_nm_np1_fr_med_1.avi",
+    "split": "dev",
+    "group": "after-work-garage",
+    "fold": 1,
+    "duration_seconds": 7.9,
+    "intervals": [
+      [
+        0.86,
+        3.44
+      ]
+    ],
+    "frame_count": 32,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/girl_smoking_a_cigarette_smoke_h_nm_np1_fr_med_0.avi",
+    "split": "dev",
+    "group": "girl-smoking-a-cigarette",
+    "fold": 0,
+    "duration_seconds": 3.8666666666666667,
+    "intervals": [
+      [
+        0.0,
+        1.62
+      ],
+      [
+        2.78,
+        3.86
+      ]
+    ],
+    "frame_count": 16,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/passive_rauchen_smoke_h_cm_np1_ri_med_0.avi",
+    "split": "dev",
+    "group": "passive-rauchen",
+    "fold": 0,
+    "duration_seconds": 5.3,
+    "intervals": [
+      [
+        0.84,
+        4.6
+      ]
+    ],
+    "frame_count": 22,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Rich_smoking_experience_smoke_h_nm_np1_fr_med_0.avi",
+    "split": "dev",
+    "group": "rich-smoking-experience",
+    "fold": 2,
+    "duration_seconds": 7.233333333333333,
+    "intervals": [
+      [
+        0.73,
+        5.12
+      ]
+    ],
+    "frame_count": 29,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/The_Matrix_4_smoke_h_nm_np1_fr_goo_1.avi",
+    "split": "dev",
+    "group": "the-matrix",
+    "fold": 1,
+    "duration_seconds": 4.366666666666666,
+    "intervals": [
+      [
+        0.51,
+        3.16
+      ]
+    ],
+    "frame_count": 18,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/you_like_a_nice_long_white_cig_smoke_u_nm_np1_ri_goo_0.avi",
+    "split": "dev",
+    "group": "nice-long-white-cig",
+    "fold": 1,
+    "duration_seconds": 7.866666666666666,
+    "intervals": [
+      [
+        0.0,
+        5.12
+      ]
+    ],
+    "frame_count": 32,
+    "action": "smoke"
+  },
+  {
+    "path": "drink/21_drink_u_nm_np1_fr_goo_9.avi",
+    "split": "dev",
+    "group": "21",
+    "fold": 0,
+    "duration_seconds": 2.0,
+    "intervals": [],
+    "frame_count": 8,
+    "action": "drink"
+  },
+  {
+    "path": "drink/Oceans12_drink_u_nm_np1_fr_goo_15.avi",
+    "split": "dev",
+    "group": "oceans-series",
+    "fold": 2,
+    "duration_seconds": 2.566666666666667,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "drink"
+  },
+  {
+    "path": "drink/Oceans13_drink_h_nm_np1_fr_goo_3.avi",
+    "split": "dev",
+    "group": "oceans-series",
+    "fold": 2,
+    "duration_seconds": 2.6,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "drink"
+  },
+  {
+    "path": "drink/The_Matrix_3_drink_h_nm_np1_ri_goo_11.avi",
+    "split": "dev",
+    "group": "the-matrix",
+    "fold": 1,
+    "duration_seconds": 2.2333333333333334,
+    "intervals": [],
+    "frame_count": 9,
+    "action": "drink"
+  },
+  {
+    "path": "eat/LONGESTYARD_eat_h_cm_np1_ri_goo_23.avi",
+    "split": "dev",
+    "group": "the-longest-yard",
+    "fold": 0,
+    "duration_seconds": 2.4,
+    "intervals": [],
+    "frame_count": 10,
+    "action": "eat"
+  },
+  {
+    "path": "eat/Superbad_eat_u_nm_np1_fr_goo_1.avi",
+    "split": "dev",
+    "group": "superbad",
+    "fold": 1,
+    "duration_seconds": 2.7,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "eat"
+  },
+  {
+    "path": "eat/The_Fugitive_4_eat_h_nm_np1_fr_goo_0.avi",
+    "split": "dev",
+    "group": "the-fugitive",
+    "fold": 2,
+    "duration_seconds": 2.8333333333333335,
+    "intervals": [],
+    "frame_count": 12,
+    "action": "eat"
+  },
+  {
+    "path": "chew/TheBoondockSaints_chew_h_nm_np1_fr_goo_48.avi",
+    "split": "dev",
+    "group": "the-boondock-saints",
+    "fold": 0,
+    "duration_seconds": 2.433333333333333,
+    "intervals": [],
+    "frame_count": 10,
+    "action": "hand_near_mouth"
+  },
+  {
+    "path": "chew/Scott_Can_t_Make_His_Bubblegum_Pop_chew_h_nm_np1_fr_med_0.avi",
+    "split": "dev",
+    "group": "bubblegum-pop",
+    "fold": 0,
+    "duration_seconds": 3.6333333333333333,
+    "intervals": [],
+    "frame_count": 15,
+    "action": "chew"
+  },
+  {
+    "path": "smoke/A_Beautiful_Mind_2_smoke_u_cm_np1_fr_goo_0.avi",
+    "split": "dev",
+    "group": "a-beautiful-mind",
+    "fold": 0,
+    "duration_seconds": 2.7,
+    "intervals": [
+      [
+        0.0,
+        1.18
+      ]
+    ],
+    "frame_count": 11,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Rauchen_f_r_Anf_nger_smoke_h_nm_np1_fr_med_1.avi",
+    "split": "dev",
+    "group": "rauchen-anfaenger",
+    "fold": 1,
+    "duration_seconds": 5.233333333333333,
+    "intervals": [
+      [
+        1.03,
+        2.88
+      ]
+    ],
+    "frame_count": 21,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Rich_smoking_experience_smoke_h_nm_np1_fr_med_1.avi",
+    "split": "dev",
+    "group": "rich-smoking-experience",
+    "fold": 2,
+    "duration_seconds": 7.566666666666666,
+    "intervals": [
+      [
+        0.69,
+        4.62
+      ]
+    ],
+    "frame_count": 31,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/nice_smoking_girl_smoke_h_nm_np1_le_med_1.avi",
+    "split": "dev",
+    "group": "nice-smoking-girl",
+    "fold": 2,
+    "duration_seconds": 9.6,
+    "intervals": [
+      [
+        1.03,
+        5.14
+      ]
+    ],
+    "frame_count": 39,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/you_like_a_nice_long_white_cig_smoke_u_nm_np1_ri_goo_1.avi",
+    "split": "dev",
+    "group": "nice-long-white-cig",
+    "fold": 1,
+    "duration_seconds": 12.5,
+    "intervals": [
+      [
+        1.35,
+        10.93
+      ]
+    ],
+    "frame_count": 50,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/zigarette_rauchen_smoke_h_nm_np1_fr_med_1.avi",
+    "split": "dev",
+    "group": "zigarette-rauchen",
+    "fold": 2,
+    "duration_seconds": 6.066666666666666,
+    "intervals": [
+      [
+        0.64,
+        3.04
+      ]
+    ],
+    "frame_count": 25,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/smoking_smoking_-_tricks!_smoke_h_nm_np1_fr_goo_1.avi",
+    "split": "dev",
+    "group": "smoking-tricks",
+    "fold": 0,
+    "duration_seconds": 7.666666666666667,
+    "intervals": [
+      [
+        0.63,
+        3.05
+      ],
+      [
+        4.52,
+        5.55
+      ]
+    ],
+    "frame_count": 31,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/girl_smoking_a_cigarette_smoke_h_nm_np1_fr_med_1.avi",
+    "split": "dev",
+    "group": "girl-smoking-a-cigarette",
+    "fold": 0,
+    "duration_seconds": 5.666666666666667,
+    "intervals": [
+      [
+        0.56,
+        2.83
+      ],
+      [
+        4.05,
+        5.47
+      ]
+    ],
+    "frame_count": 23,
+    "action": "smoke"
+  },
+  {
+    "path": "drink/BATMAN_BEGINS_drink_h_nm_np1_fr_goo_13.avi",
+    "split": "dev",
+    "group": "batman-begins",
+    "fold": 1,
+    "duration_seconds": 1.6333333333333333,
+    "intervals": [],
+    "frame_count": 7,
+    "action": "drink"
+  },
+  {
+    "path": "drink/AmericanGangster_drink_h_nm_np1_fr_goo_17.avi",
+    "split": "dev",
+    "group": "american-gangster",
+    "fold": 0,
+    "duration_seconds": 3.6666666666666665,
+    "intervals": [],
+    "frame_count": 15,
+    "action": "drink"
+  },
+  {
+    "path": "drink/Juno_drink_h_nm_np1_fr_goo_0.avi",
+    "split": "dev",
+    "group": "juno",
+    "fold": 0,
+    "duration_seconds": 4.333333333333333,
+    "intervals": [],
+    "frame_count": 18,
+    "action": "drink"
+  },
+  {
+    "path": "eat/HP_PRISONER_OF_AZKABAN_eat_u_cm_np1_fr_goo_9.avi",
+    "split": "dev",
+    "group": "hp-prisoner",
+    "fold": 1,
+    "duration_seconds": 1.6666666666666667,
+    "intervals": [],
+    "frame_count": 7,
+    "action": "eat"
+  },
+  {
+    "path": "eat/RATRACE_eat_h_nm_np1_fr_goo_12.avi",
+    "split": "dev",
+    "group": "ratrace",
+    "fold": 0,
+    "duration_seconds": 1.8333333333333333,
+    "intervals": [],
+    "frame_count": 8,
+    "action": "eat"
+  },
+  {
+    "path": "chew/Big_League_Chew_chew_h_nm_np1_fr_goo_0.avi",
+    "split": "dev",
+    "group": "big-league",
+    "fold": 2,
+    "duration_seconds": 5.233333333333333,
+    "intervals": [],
+    "frame_count": 21,
+    "action": "chew"
+  },
+  {
+    "path": "chew/LittleChildren_chew_h_nm_np1_fr_goo_7.avi",
+    "split": "dev",
+    "group": "little-children",
+    "fold": 2,
+    "duration_seconds": 2.7,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "chew"
+  },
+  {
+    "path": "smoke/more_smoking_smoke_h_cm_np1_ri_med_0.avi",
+    "split": "holdout",
+    "group": "more-smoking",
+    "fold": null,
+    "duration_seconds": 2.5,
+    "intervals": [
+      [
+        0.0,
+        0.96
+      ]
+    ],
+    "frame_count": 10,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/raucher_smoke_u_nm_np1_fr_med_0.avi",
+    "split": "holdout",
+    "group": "raucher-outdoors",
+    "fold": null,
+    "duration_seconds": 4.0,
+    "intervals": [
+      [
+        0.0,
+        2.62
+      ]
+    ],
+    "frame_count": 16,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Raucher_TRICK_xD_smoke_h_cm_np1_fr_med_0.avi",
+    "split": "holdout",
+    "group": "raucher-trick",
+    "fold": null,
+    "duration_seconds": 4.333333333333333,
+    "intervals": [
+      [
+        0.96,
+        2.62
+      ],
+      [
+        3.53,
+        4.13
+      ]
+    ],
+    "frame_count": 18,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/ricky_bobby_smoke_h_nm_np1_fr_med_0.avi",
+    "split": "holdout",
+    "group": "ricky-bobby",
+    "fold": null,
+    "duration_seconds": 1.5,
+    "intervals": [
+      [
+        0.72,
+        1.32
+      ]
+    ],
+    "frame_count": 6,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Sara_beim_Rauchen_-_Volume_3_smoke_h_cm_np1_fr_med_0.avi",
+    "split": "holdout",
+    "group": "sara-rauchen",
+    "fold": null,
+    "duration_seconds": 2.6333333333333333,
+    "intervals": [
+      [
+        0.48,
+        2.62
+      ]
+    ],
+    "frame_count": 11,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/smoking_a_cigarette_smoke_h_nm_np1_fr_med_0.avi",
+    "split": "holdout",
+    "group": "smoking-a-cigarette-porch",
+    "fold": null,
+    "duration_seconds": 9.3,
+    "intervals": [
+      [
+        0.74,
+        2.42
+      ],
+      [
+        4.32,
+        6.55
+      ]
+    ],
+    "frame_count": 38,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/smoking_again_smoke_h_cm_np1_le_goo_0.avi",
+    "split": "holdout",
+    "group": "smoking-again",
+    "fold": null,
+    "duration_seconds": 6.1,
+    "intervals": [
+      [
+        0.59,
+        5.64
+      ]
+    ],
+    "frame_count": 25,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/smoking_video_smoke_h_nm_np1_fr_goo_1.avi",
+    "split": "holdout",
+    "group": "smoking-video-blue",
+    "fold": null,
+    "duration_seconds": 14.8,
+    "intervals": [
+      [
+        0.0,
+        9.95
+      ]
+    ],
+    "frame_count": 60,
+    "action": "smoke"
+  },
+  {
+    "path": "drink/CasinoRoyale_drink_h_nm_np1_fr_goo_6.avi",
+    "split": "holdout",
+    "group": "casino-royale",
+    "fold": null,
+    "duration_seconds": 2.8,
+    "intervals": [],
+    "frame_count": 12,
+    "action": "drink"
+  },
+  {
+    "path": "drink/DONNIE_DARKO_drink_u_nm_np1_fr_goo_4.avi",
+    "split": "holdout",
+    "group": "donnie-darko",
+    "fold": null,
+    "duration_seconds": 1.8,
+    "intervals": [],
+    "frame_count": 8,
+    "action": "drink"
+  },
+  {
+    "path": "drink/Finding_Forrester_3_drink_u_nm_np1_fr_goo_15.avi",
+    "split": "holdout",
+    "group": "finding-forrester",
+    "fold": null,
+    "duration_seconds": 4.566666666666666,
+    "intervals": [],
+    "frame_count": 19,
+    "action": "drink"
+  },
+  {
+    "path": "drink/Pirates_1_drink_u_nm_np1_fr_goo_0.avi",
+    "split": "holdout",
+    "group": "pirates",
+    "fold": null,
+    "duration_seconds": 2.466666666666667,
+    "intervals": [],
+    "frame_count": 10,
+    "action": "drink"
+  },
+  {
+    "path": "eat/EVOLUTION_eat_u_cm_np1_fr_goo_16.avi",
+    "split": "holdout",
+    "group": "evolution",
+    "fold": null,
+    "duration_seconds": 3.466666666666667,
+    "intervals": [],
+    "frame_count": 14,
+    "action": "eat"
+  },
+  {
+    "path": "eat/Hitch_Part_2_eat_h_nm_np1_fr_goo_0.avi",
+    "split": "holdout",
+    "group": "hitch",
+    "fold": null,
+    "duration_seconds": 1.7666666666666666,
+    "intervals": [],
+    "frame_count": 7,
+    "action": "hand_near_mouth"
+  },
+  {
+    "path": "eat/NOVA_ELEGANTUNIVERSE3_eat_h_nm_np1_ri_goo_0.avi",
+    "split": "holdout",
+    "group": "nova-elegant-universe",
+    "fold": null,
+    "duration_seconds": 3.7666666666666666,
+    "intervals": [],
+    "frame_count": 15,
+    "action": "eat"
+  },
+  {
+    "path": "eat/OldSchool_eat_h_nm_np1_fr_goo_20.avi",
+    "split": "holdout",
+    "group": "old-school",
+    "fold": null,
+    "duration_seconds": 1.6,
+    "intervals": [],
+    "frame_count": 7,
+    "action": "eat"
+  },
+  {
+    "path": "eat/WeddingCrashers_eat_h_nm_np1_fr_goo_12.avi",
+    "split": "holdout",
+    "group": "wedding-crashers",
+    "fold": null,
+    "duration_seconds": 2.5,
+    "intervals": [],
+    "frame_count": 10,
+    "action": "eat"
+  },
+  {
+    "path": "chew/Kaugummiblase_1_chew_h_cm_np1_le_med_0.avi",
+    "split": "holdout",
+    "group": "kaugummiblase",
+    "fold": null,
+    "duration_seconds": 2.6333333333333333,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "chew"
+  },
+  {
+    "path": "chew/Loud_Chewing_chew_u_cm_np1_fr_med_0.avi",
+    "split": "holdout",
+    "group": "loud-chewing",
+    "fold": null,
+    "duration_seconds": 2.6333333333333333,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "chew"
+  },
+  {
+    "path": "chew/Mr__Bubblegum_chew_h_nm_np1_fr_med_0.avi",
+    "split": "holdout",
+    "group": "mr-bubblegum",
+    "fold": null,
+    "duration_seconds": 2.966666666666667,
+    "intervals": [],
+    "frame_count": 12,
+    "action": "chew"
+  },
+  {
+    "path": "smoke/American_History_X_smoke_h_nm_np1_fr_goo_26.avi",
+    "split": "extra",
+    "group": "american-history-x",
+    "fold": null,
+    "duration_seconds": 2.0,
+    "intervals": [
+      [
+        0.2,
+        1.55
+      ]
+    ],
+    "frame_count": 8,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Glory_smoke_h_nm_np1_fr_goo_41.avi",
+    "split": "extra",
+    "group": "glory",
+    "fold": null,
+    "duration_seconds": 3.6333333333333333,
+    "intervals": [
+      [
+        0.38,
+        3.62
+      ]
+    ],
+    "frame_count": 15,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/How_to_smoke_smoke_h_nm_np1_fr_goo_0.avi",
+    "split": "extra",
+    "group": "how-to-smoke",
+    "fold": null,
+    "duration_seconds": 4.133333333333334,
+    "intervals": [
+      [
+        0.45,
+        2.5
+      ]
+    ],
+    "frame_count": 17,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Laughing_Girl_smoke_u_nm_np1_ri_goo_0.avi",
+    "split": "extra",
+    "group": "laughing-girl",
+    "fold": null,
+    "duration_seconds": 3.2,
+    "intervals": [
+      [
+        0.65,
+        2.22
+      ]
+    ],
+    "frame_count": 13,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Raucher_Antiraucher_Werbung_smoke_h_cm_np1_fr_goo_2.avi",
+    "split": "extra",
+    "group": "antiraucher-werbung",
+    "fold": null,
+    "duration_seconds": 4.0,
+    "intervals": [
+      [
+        0.0,
+        2.2
+      ]
+    ],
+    "frame_count": 16,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/Veoh_Alpha_Dog_1_smoke_h_nm_np1_fr_goo_20.avi",
+    "split": "extra",
+    "group": "alpha-dog",
+    "fold": null,
+    "duration_seconds": 3.6666666666666665,
+    "intervals": [
+      [
+        0.0,
+        1.9
+      ]
+    ],
+    "frame_count": 15,
+    "action": "smoke"
+  },
+  {
+    "path": "drink/Eurotrip_drink_h_nm_np1_ri_goo_7.avi",
+    "split": "extra",
+    "group": "eurotrip",
+    "fold": null,
+    "duration_seconds": 2.6,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "drink"
+  },
+  {
+    "path": "drink/GardenWiseA256kb_drink_u_cm_np1_fr_goo_0.avi",
+    "split": "extra",
+    "group": "gardenwise",
+    "fold": null,
+    "duration_seconds": 4.433333333333334,
+    "intervals": [],
+    "frame_count": 18,
+    "action": "drink"
+  },
+  {
+    "path": "drink/SocialSeminarBunny_drink_h_nm_np1_le_med_0.avi",
+    "split": "extra",
+    "group": "social-seminar",
+    "fold": null,
+    "duration_seconds": 2.8,
+    "intervals": [],
+    "frame_count": 12,
+    "action": "drink"
+  },
+  {
+    "path": "drink/gangboy256kb_drink_h_nm_np1_ri_goo_0.avi",
+    "split": "extra",
+    "group": "gangboy",
+    "fold": null,
+    "duration_seconds": 3.566666666666667,
+    "intervals": [],
+    "frame_count": 15,
+    "action": "drink"
+  },
+  {
+    "path": "eat/20060723sfjffsomelikeitwarmed_eat_u_cm_np1_fr_med_2.avi",
+    "split": "extra",
+    "group": "some-like-it-warmed",
+    "fold": null,
+    "duration_seconds": 1.7666666666666666,
+    "intervals": [],
+    "frame_count": 7,
+    "action": "eat"
+  },
+  {
+    "path": "eat/ChildrenOfMen_eat_u_cm_np1_fr_med_3.avi",
+    "split": "extra",
+    "group": "children-of-men",
+    "fold": null,
+    "duration_seconds": 2.6333333333333333,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "eat"
+  },
+  {
+    "path": "eat/NoCountryForOldMen_eat_u_nm_np1_fr_med_2.avi",
+    "split": "extra",
+    "group": "no-country",
+    "fold": null,
+    "duration_seconds": 2.6333333333333333,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "eat"
+  },
+  {
+    "path": "chew/Blowing_Bubbles!_chew_h_nm_np1_fr_goo_2.avi",
+    "split": "extra",
+    "group": "blowing-bubbles",
+    "fold": null,
+    "duration_seconds": 5.033333333333333,
+    "intervals": [],
+    "frame_count": 21,
+    "action": "chew"
+  },
+  {
+    "path": "chew/Fun_Chewing_Gum!_chew_h_nm_np1_fr_med_0.avi",
+    "split": "extra",
+    "group": "fun-chewing",
+    "fold": null,
+    "duration_seconds": 3.433333333333333,
+    "intervals": [],
+    "frame_count": 14,
+    "action": "chew"
+  },
+  {
+    "path": "chew/prideandprejudice1_chew_u_nm_np1_fr_goo_6.avi",
+    "split": "extra",
+    "group": "pride-prejudice",
+    "fold": null,
+    "duration_seconds": 2.533333333333333,
+    "intervals": [],
+    "frame_count": 11,
+    "action": "chew"
+  },
+  {
+    "path": "smoke/girl_smoking_smoke_h_cm_np1_ri_goo_1.avi",
+    "split": "fresh",
+    "group": "girl-smoking-outside",
+    "fold": null,
+    "duration_seconds": 3.4,
+    "intervals": [
+      [
+        0.49,
+        2.27
+      ]
+    ],
+    "frame_count": 14,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/smoking_1_smoke_h_cm_np1_ri_goo_0.avi",
+    "split": "fresh",
+    "group": "smoking-street",
+    "fold": null,
+    "duration_seconds": 7.566666666666666,
+    "intervals": [
+      [
+        0.56,
+        4.0
+      ]
+    ],
+    "frame_count": 31,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/smoking_2_smoke_h_cm_np1_ri_med_0.avi",
+    "split": "fresh",
+    "group": "smoking-street",
+    "fold": null,
+    "duration_seconds": 4.466666666666667,
+    "intervals": [
+      [
+        0.76,
+        2.36
+      ]
+    ],
+    "frame_count": 18,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/smoking_3_smoke_h_cm_np1_le_med_0.avi",
+    "split": "fresh",
+    "group": "smoking-street",
+    "fold": null,
+    "duration_seconds": 1.8,
+    "intervals": [
+      [
+        0.33,
+        1.03
+      ]
+    ],
+    "frame_count": 8,
+    "action": "smoke"
+  },
+  {
+    "path": "smoke/smoking_smoke_h_nm_np1_fr_med_0.avi",
+    "split": "fresh",
+    "group": "smoking-indoor",
+    "fold": null,
+    "duration_seconds": 7.366666666666666,
+    "intervals": [
+      [
+        0.0,
+        2.27
+      ],
+      [
+        4.8,
+        7.35
+      ]
+    ],
+    "frame_count": 30,
+    "action": "smoke"
+  },
+  {
+    "path": "drink/50_FIRST_DATES_drink_u_nm_np1_fr_goo_29.avi",
+    "split": "fresh",
+    "group": "50-first-dates",
+    "fold": null,
+    "duration_seconds": 1.6666666666666667,
+    "intervals": [],
+    "frame_count": 7,
+    "action": "drink"
+  },
+  {
+    "path": "drink/AboutABoy_drink_u_nm_np1_fr_goo_8.avi",
+    "split": "fresh",
+    "group": "about-a-boy",
+    "fold": null,
+    "duration_seconds": 5.7,
+    "intervals": [],
+    "frame_count": 23,
+    "action": "drink"
+  },
+  {
+    "path": "drink/Gattaca_drink_h_cm_np1_fr_goo_2.avi",
+    "split": "fresh",
+    "group": "gattaca",
+    "fold": null,
+    "duration_seconds": 2.3,
+    "intervals": [],
+    "frame_count": 10,
+    "action": "drink"
+  },
+  {
+    "path": "eat/StrangerThanFiction_eat_h_nm_np1_ri_goo_4.avi",
+    "split": "fresh",
+    "group": "stranger-than-fiction",
+    "fold": null,
+    "duration_seconds": 5.633333333333334,
+    "intervals": [],
+    "frame_count": 23,
+    "action": "eat"
+  },
+  {
+    "path": "chew/Bubblegum_Wigger_chew_h_nm_np1_fr_goo_0.avi",
+    "split": "fresh",
+    "group": "bubblegum-wigger",
+    "fold": null,
+    "duration_seconds": 2.8666666666666667,
+    "intervals": [],
+    "frame_count": 12,
+    "action": "chew"
+  }
+]

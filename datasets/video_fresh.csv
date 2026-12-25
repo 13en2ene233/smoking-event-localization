@@ -1,0 +1,11 @@
+path,split,group,action,intervals,note
+smoke/girl_smoking_smoke_h_cm_np1_ri_goo_1.avi,test,girl-smoking-outside,smoke,0.49-2.27,右侧人物吸烟
+smoke/smoking_1_smoke_h_cm_np1_ri_goo_0.avi,test,smoking-street,smoke,0.56-4.00,侧脸指间烟支入口
+smoke/smoking_2_smoke_h_cm_np1_ri_med_0.avi,test,smoking-street,smoke,0.76-2.36,侧脸举烟后移开
+smoke/smoking_3_smoke_h_cm_np1_le_med_0.avi,test,smoking-street,smoke,0.33-1.03,切镜后短暂吸入
+smoke/smoking_smoke_h_nm_np1_fr_med_0.avi,test,smoking-indoor,smoke,0.00-2.27|4.80-7.35,叼烟后吸入及吐烟
+drink/50_FIRST_DATES_drink_u_nm_np1_fr_goo_29.avi,test,50-first-dates,drink,,开瓶饮用
+drink/AboutABoy_drink_u_nm_np1_fr_goo_8.avi,test,about-a-boy,drink,,沙发饮用
+drink/Gattaca_drink_h_cm_np1_fr_goo_2.avi,test,gattaca,drink,,近景举杯
+eat/StrangerThanFiction_eat_h_nm_np1_ri_goo_4.avi,test,stranger-than-fiction,eat,,特写进食
+chew/Bubblegum_Wigger_chew_h_nm_np1_fr_goo_0.avi,test,bubblegum-wigger,chew,,正面咀嚼

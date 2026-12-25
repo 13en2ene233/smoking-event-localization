@@ -1,0 +1,21 @@
+{
+  "image_features_shape": [
+    1111,
+    512
+  ],
+  "image_split_counts": {
+    "validation": 167,
+    "train": 777,
+    "test": 167
+  },
+  "video_count": 91,
+  "video_frames": 1477,
+  "video_split_counts": {
+    "fresh": 10,
+    "dev": 45,
+    "extra": 16,
+    "holdout": 20
+  },
+  "development_frames": 766,
+  "encoder_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+}
