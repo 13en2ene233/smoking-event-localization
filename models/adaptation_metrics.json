@@ -1,0 +1,94 @@
+{
+  "seed": 1211,
+  "architecture": "mobilenet_v3_small",
+  "image_threshold": 0.425,
+  "image": {
+    "validation": {
+      "tn": 69,
+      "fp": 15,
+      "fn": 17,
+      "tp": 66,
+      "accuracy": 0.8083832335329342,
+      "precision": 0.8148148148148148,
+      "recall": 0.7951807228915663,
+      "f1": 0.8048780487804879
+    },
+    "test": {
+      "tn": 73,
+      "fp": 11,
+      "fn": 24,
+      "tp": 59,
+      "accuracy": 0.7904191616766467,
+      "precision": 0.8428571428571429,
+      "recall": 0.7108433734939759,
+      "f1": 0.7712418300653595
+    }
+  },
+  "video_training_clips": 15,
+  "video_frames": {
+    "smoking": 85,
+    "not_smoking": 127
+  },
+  "elapsed_seconds": 26.078,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.28695656660692975,
+      "threshold": 0.3,
+      "hit": 4,
+      "false_alarm": 3,
+      "miss": 2,
+      "f1": 0.6153846153846154,
+      "precision": 0.5714285714285714
+    },
+    {
+      "epoch": 2,
+      "loss": 0.08283772520243278,
+      "threshold": 0.425,
+      "hit": 4,
+      "false_alarm": 4,
+      "miss": 2,
+      "f1": 0.5714285714285714,
+      "precision": 0.5
+    },
+    {
+      "epoch": 3,
+      "loss": 0.06024764722320162,
+      "threshold": 0.425,
+      "hit": 4,
+      "false_alarm": 3,
+      "miss": 2,
+      "f1": 0.6153846153846154,
+      "precision": 0.5714285714285714
+    },
+    {
+      "epoch": 4,
+      "loss": 0.04231276813519189,
+      "threshold": 0.55,
+      "hit": 4,
+      "false_alarm": 4,
+      "miss": 2,
+      "f1": 0.5714285714285714,
+      "precision": 0.5
+    },
+    {
+      "epoch": 5,
+      "loss": 0.03800885233528707,
+      "threshold": 0.65,
+      "hit": 4,
+      "false_alarm": 3,
+      "miss": 2,
+      "f1": 0.6153846153846154,
+      "precision": 0.5714285714285714
+    }
+  ],
+  "selected": {
+    "epoch": 1,
+    "threshold": 0.3,
+    "hit": 4,
+    "false_alarm": 3,
+    "miss": 2,
+    "f1": 0.6153846153846154,
+    "precision": 0.5714285714285714
+  }
+}
